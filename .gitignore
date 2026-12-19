@@ -1,0 +1,4 @@
+_cache/
+*.local.json
+*.key
+*access-code*
